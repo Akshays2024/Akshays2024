@@ -1,5 +1,7 @@
 <div align="center">
 
+![Cyberpunk Developer Laboratory](banner.png)
+
 # 🚀 Welcome to Akshay's Digital Laboratory 🧪
 
 <a href="https://git.io/typing-svg">
